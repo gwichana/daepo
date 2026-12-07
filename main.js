@@ -15,8 +15,8 @@ function start() {
 		if (3 <= num && num <= 10000 && num == Math.floor(num)) {
 			myModal.toggle();
 			for (var i = 0; i < num; i++) if (i + 1 != 9 && i + 1 != 19) seqArray.push(i + 1);
-			for (var i = 0; i < seqArray.length; i++) {
-				var rand = Math.floor(Math.random() * seqArray.length);
+			for (var i = seqArray.length - 1; i > 0; i--) {
+				var rand = Math.floor(Math.random() * (i + 1));
 				var tmp = seqArray[i];
 				seqArray[i] = seqArray[rand];
 				seqArray[rand] = tmp;
